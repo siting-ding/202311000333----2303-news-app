@@ -1,0 +1,9 @@
+
+.top-text {
+        font-size: 48rpx; /* 字体放大（可根据需求调整数值，越大字号越大） */
+        text-align: center; /* 字体居中 */
+        font-weight: bold; /* 可选：加粗让文字更醒目，不想加粗可删除此行 */
+        margin: 20rpx 0; /* 可选：上下留间距，避免贴边，不想留间距可删除此行 */
+}
+.uni-media-list-body{height:auto;}
+.uni-media-list-text-top{line-height: 1.6em;}
